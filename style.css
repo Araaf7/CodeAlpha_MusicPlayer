@@ -1,0 +1,89 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(185deg, #003115, #00cab3);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.player {
+  background: #00694f;
+  padding: 20px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+h2, h3 {
+  margin: 10px 0;
+}
+
+.controls button {
+  font-size: 24px;
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #00694f;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #00694f;
+  border: solid 2px #fff;
+    color: #fff;
+}
+
+.progress-container {
+  background: #555;
+  border-radius: 10px;
+  height: 8px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.progress {
+  background: #fff;
+  height: 8px;
+  width: 0%;
+  border-radius: 10px;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.volume-control {
+  margin: 15px 0;
+}
+
+#volume {
+  width: 100%;
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  padding: 8px;
+  cursor: pointer;
+  background: #00423a;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+#playlist li.active {
+  background: #00cab3;
+  border: solid 1px #fff;
+}
